@@ -131,15 +131,9 @@ Tippen auf den Screenshot öffnet ebenfalls die Webseite.
 </div>
 <div class="platform right studio">
   <mdi-creation class="platform-icon" />
-  <div class="platform-label">Studio <span class="price">129,- €</span></div>
+  <div class="platform-label">Studio <span class="price">99,99 €</span></div>
 
-+ KI Tools
-+ Magic Mask
-+ Voice Isolation
-+ Super Scale
-+ Untertitel von Audio
-+ Audio Transcription
-+ Smart Reframe
++ KI-Tools <span class="ki-list">(Magic Mask, Voice Isolation, Super Scale, Untertitel von Audio, Audio Transcription, Smart Reframe)</span>
 
 </div>
   </div>
@@ -217,7 +211,7 @@ Fokus auf die KI-Tools (DaVinci Neural Engine). Live in Resolve zeigen: Magic Ma
     <div class="ov-price">99,99 €</div>
   </div>
   <div class="ov-cell ov-studio">
-    <div class="ov-price">305.- € €</div>
+    <div class="ov-price">305.- €</div>
     <ul>
     <li>Einmalig, kein Abo</li>
     <li>zwei Rechner</li>
@@ -380,16 +374,68 @@ Media Pool, Viewer, Audiopegel, Werkzeug- & Transportleiste, Timeline, Seitenlei
 -->
 
 ---
-layout: center
-class: text-center
----
 
-# Weitere Folien folgen …
+# Projekt erstellen
 
-<div class="opacity-60">TODO</div>
+<div class="project-home">
+  <mdi-home />
+</div>
 
 <!--
-Notizen: Platzhalter – neue Folien mit `---` anlegen.
+Notizen: Über das Haus-Symbol rechts unten in der Seitenleiste in den Projektmanager, dort ein neues Projekt anlegen und benennen.
+-->
+
+---
+
+# Import von Medien
+
+<div class="mediapool-shot">
+  <img src="/images/mediapool.png" alt="Media Pool von DaVinci Resolve am iPad mit Schaltfläche „Medien importieren“">
+</div>
+
+<!--
+Notizen: Media Pool am iPad – über „Medien importieren“ Clips, Fotos und Audio aus der Fotos-App oder Dateien holen.
+-->
+
+---
+layout: cover
+class: cover-slide
+---
+
+<div class="resolve-stripes"><span /><span /><span /><span /></div>
+
+# Übung <span class="accent">1</span>
+
+<!--
+Notizen: Erste Übung – Clips aufnehmen, Projekt anlegen, importieren und ordnen.
+-->
+
+---
+
+# Übung 1
+
+<div class="ex-grid">
+<div>
+  <div class="ex-head">4 Clips aufnehmen</div>
+  <div class="ex-clip"><mdi-image-filter-hdr class="ex-icon c-blue" /><div><b>1× Totale</b><span>des ganzen Raums</span></div></div>
+  <div class="ex-clip"><mdi-account class="ex-icon c-red" /><div><b>1× Halbnahe</b><span>einer Person</span></div></div>
+  <div class="ex-clip"><mdi-hand-back-right class="ex-icon c-orange" /><div><b>1× Close-up</b><span>z. B. Hände</span></div></div>
+  <div class="ex-clip"><mdi-keyboard class="ex-icon c-orange" /><div><b>1× Close-up</b><span>z. B. schreiben, tippen</span></div></div>
+</div>
+<div>
+  <div class="ex-head">In DaVinci Resolve</div>
+  <ol class="ex-steps">
+    <li><b>Projekt erstellen</b><span>Name: <code>DOS_WORKSHOP_ÜBUNG_1</code></span></li>
+    <li><b>Clips importieren</b></li>
+    <li><b>Bins erstellen</b><span>CLIPS und TIMELINE</span></li>
+    <li><b>Clips verschieben und Farben geben</b>
+      <span><i class="dot c-blue"></i>Totale: Blau &nbsp; <i class="dot c-red"></i>Nahe: Rot &nbsp; <i class="dot c-orange"></i>Close-up: Orange</span></li>
+  </ol>
+</div>
+</div>
+
+<!--
+Notizen: Links: was aufgenommen wird. Rechts: Arbeitsschritte in Resolve. Farben helfen später beim Finden der Einstellungsgrößen.
 -->
 
 ---

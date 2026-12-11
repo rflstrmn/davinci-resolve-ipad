@@ -77,6 +77,8 @@
 .platform { text-align: center; }
 .platform ul { display: inline-block; text-align: left; font-size: 1.15rem; margin-top: 1.25rem; }
 .platform li { margin: 0.5rem 0; }
+.ki-list { color: var(--dr-muted); font-size: 0.95rem; }
+.studio ul { max-width: 22rem; }
 .platform-label { font-size: 1.4rem; font-weight: 700; letter-spacing: 0.02em; }
 .platform-icon { display: block; width: 88px; height: 88px; margin: 0.75rem auto 0.25rem; color: var(--dr-accent); }
 .platforms .platform-icon, .platforms .platform-label, .platforms li { opacity: 0; }
@@ -101,6 +103,8 @@
 .platforms.tree-run li:nth-child(4) { animation-delay: calc(var(--list) + 0.75s); }
 .platforms.tree-run li:nth-child(5) { animation-delay: calc(var(--list) + 1s); }
 .platforms.tree-run li:nth-child(6) { animation-delay: calc(var(--list) + 1.25s); }
+.platforms.tree-run li:nth-child(7) { animation-delay: calc(var(--list) + 1.5s); }
+.platforms.tree-run li:nth-child(8) { animation-delay: calc(var(--list) + 1.75s); }
 
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fade-in { to { opacity: 1; } }
@@ -145,6 +149,7 @@
 .phase3:not(.slidev-vclick-hidden) .right li { animation: slide-in 0.35s ease-out both; animation-delay: calc(3.4s + var(--i, 0) * 0.25s); }
 .phase3 li:nth-child(2) { --i: 1; } .phase3 li:nth-child(3) { --i: 2; } .phase3 li:nth-child(4) { --i: 3; }
 .phase3 li:nth-child(5) { --i: 4; } .phase3 li:nth-child(6) { --i: 5; }
+.phase3 li:nth-child(7) { --i: 6; } .phase3 li:nth-child(8) { --i: 7; }
 .neq {
   position: absolute; left: 0; right: 0; top: 112px; height: 88px;
   display: flex; align-items: center; justify-content: center; font-size: 5rem; font-weight: 300; line-height: 1; color: var(--dr-text);
@@ -165,13 +170,13 @@
 .ov-cell {
   background: var(--dr-panel); border: 1px solid var(--dr-border); border-radius: 12px;
   padding: 1rem 1.25rem; min-height: 190px; font-size: 1.05rem;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
 }
 .ov-studio { border-color: var(--dr-accent); }
 .ov-price { font-size: 1.4rem; font-weight: 700; margin-bottom: 0.5rem; }
 .ov-studio .ov-price { color: var(--dr-accent); }
-.slidev-layout .ov-cell ul { margin: 0; padding-left: 0; list-style-position: inside; }
-/* Zelle nur mit Preis (z. B. KOSTENLOS): mittig/mittig */
-.ov-cell:not(:has(li)) { display: flex; align-items: center; justify-content: center; }
+.slidev-layout .ov-cell ul { margin: 0; padding-left: 0; list-style: none; }
+/* Zelle nur mit Preis (z. B. KOSTENLOS): kein Abstand unter dem Preis */
 .ov-cell:not(:has(li)) .ov-price { margin: 0; }
 .ov-cell li { margin: 0.25rem 0; }
 .overview.ov-single { margin-top: 8rem; }
@@ -259,3 +264,27 @@
 .split .tl-part.shift { transform: translateY(var(--dy)); }
 .tl-box-labeled { width: calc(100% - 5.5rem); margin-left: auto; }
 .tl-track { right: calc(100% + 0.8rem); color: var(--dr-text); }
+
+/* Folie „Import von Medien“: Media-Pool-Ausschnitt */
+.mediapool-shot { display: flex; justify-content: center; margin-top: 1rem; }
+.mediapool-shot img { height: 400px; border-radius: 8px; border: 1px solid var(--dr-border); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6); }
+
+/* Folie „Projekt erstellen“: Haus-Symbol wie in der Seitenleiste (grau) */
+.project-home { display: flex; justify-content: center; align-items: center; height: 340px; }
+.project-home svg { width: 220px; height: 220px; color: #8a8a8a; }
+
+/* Übung 1: zweispaltig */
+.ex-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 1.5rem; }
+.ex-head { font-size: 1.15rem; font-weight: 700; color: var(--dr-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; }
+.ex-clip { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.1rem; }
+.ex-icon { width: 52px; height: 52px; flex: none; }
+.ex-clip b, .ex-steps b { display: block; font-size: 1.15rem; }
+.ex-clip span, .ex-steps li > span { display: block; color: var(--dr-muted); font-size: 1rem; }
+.slidev-layout .ex-steps { margin: 0; padding-left: 1.4rem; }
+.slidev-layout .ex-steps li { margin: 0 0 1.1rem; padding-left: 0.3rem; }
+.ex-steps li::marker { color: var(--dr-accent); font-weight: 700; }
+.ex-steps code { font-size: 0.95rem; }
+.dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; margin-right: 0.3em; vertical-align: baseline; }
+.c-blue { color: var(--dr-blue); } .dot.c-blue { background: var(--dr-blue); }
+.c-red { color: var(--dr-red); } .dot.c-red { background: var(--dr-red); }
+.c-orange { color: #f28c28; } .dot.c-orange { background: #f28c28; }
